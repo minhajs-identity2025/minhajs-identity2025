@@ -4,8 +4,8 @@
 
 ### 📫 Connect with Me
 
-- **Portfolio:** [MinhajSadik Website](https://minhajsadik.com)
-- **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/minhajosadik)
+- **Portfolio:** [Go to Portfolio](https://minhajsadik.com)
+- **LinkedIn:** [Go to LinkedIn](https://www.linkedin.com/in/minhajosadik)
 - **Email:** dm@minhajsadik.com
 
 
