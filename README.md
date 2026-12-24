@@ -1,1 +1,1 @@
-[![GitHub Streak](https://demolab.com)](https://minhajs-identity2025/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=minhajs-identity2025&theme=dark)](https://git.io/streak-stats)
